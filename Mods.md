@@ -4,4 +4,10 @@ They'll then be further categorized by whether they're server side, client side,
 
 ***
 
+# Decorations
+Mods dedicated to adding decorations to the game.
+
+***
+
 ## Server Side
+1. [KleeSlabs](https://modrinth.com/mod/7uh75ruZ)
