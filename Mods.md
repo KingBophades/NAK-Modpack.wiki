@@ -1,3 +1,3 @@
-Mods will be categorized by whether they're server side, client side, or required on both.
+Mods will be categorized by function (decoration, equipment, food, etc).
 
-They will then be further categorized by function (decoration, equipment, food, etc).
+They'll then be further categorized by whether they're server side, client side, or required on both.
